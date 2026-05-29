@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --background: #1a1008;
+  --foreground: #f5e6d0;
+  --shelf-color: #5c3a1e;
+  --shelf-dark: #3d2410;
+  --accent: #c8973a;
+  --card-bg: #2d1f0e;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Georgia', serif;
+  min-height: 100vh;
+}
+
+/* 本棚の木目テクスチャ */
+.shelf {
+  background: linear-gradient(180deg, #6b4423 0%, #5c3a1e 60%, #3d2410 100%);
+  border-bottom: 4px solid #2a1a08;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+}
+
+/* 本の背表紙 */
+.book-spine {
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transform-origin: bottom center;
+}
+
+.book-spine:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.6);
+}
+
+/* スクロールバー */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--shelf-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 4px;
+}
